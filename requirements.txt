@@ -1,0 +1,11 @@
+langchain 
+sentence-transformers 
+faiss-cpu 
+streamlit 
+pypdf2 
+python-dotenv
+langchain-community 
+langchain-huggingface
+transformers 
+torch 
+accelerate

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+rag_env/
+*.env
+
+# Large files / generated
+data/*
+index/*
+*.faiss
+*.pkl
+
+# Streamlit
+.streamlit/
